@@ -37,7 +37,6 @@ public class MainActivity extends Activity {
             getResources().getDisplayMetrics().density);
     }
 
-    @Override
     public void onCreate(Bundle saved) {
         super.onCreate(saved);
 
